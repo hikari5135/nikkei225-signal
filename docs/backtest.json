@@ -1,153 +1,25 @@
 {
-  "updated_at": "2026-12-08T11:28:40.375913+00:00",
+  "updated_at": "2026-12-09T12:09:27.761251+00:00",
   "data_source": "NIY=F",
-  "period_start": "2026-09-29 15:05",
-  "period_end": "2026-12-08 20:15",
+  "period_start": "2026-09-30 15:05",
+  "period_end": "2026-12-09 20:55",
   "unit_note": "損益は日経225指数ポイント換算です(円換算・手数料/スプレッド控除前の理論値)",
   "summary": {
-    "total_trades": 545,
-    "win_trades": 174,
-    "lose_trades": 371,
+    "total_trades": 539,
+    "win_trades": 175,
+    "lose_trades": 364,
     "stop_loss_trades": 0,
-    "win_rate": 31.9,
-    "total_pnl": -13145.0,
-    "avg_win": 319.37,
-    "avg_loss": -185.22,
+    "win_rate": 32.5,
+    "total_pnl": -12590.0,
+    "avg_win": 315.94,
+    "avg_loss": -186.48,
     "max_win": 1760.0,
     "max_loss": -4565.0,
-    "max_drawdown": -16105.0,
-    "expectancy": -24.12,
+    "max_drawdown": -15530.0,
+    "expectancy": -23.36,
     "profit_factor": 0.81
   },
   "trades": [
-    {
-      "side": "long",
-      "entry_price": 60905.0,
-      "entry_time": "2026-12-02 20:40",
-      "exit_price": 61015.0,
-      "exit_time": "2026-12-02 22:15",
-      "pnl": 110.0
-    },
-    {
-      "side": "short",
-      "entry_price": 61015.0,
-      "entry_time": "2026-12-02 22:15",
-      "exit_price": 61090.0,
-      "exit_time": "2026-12-02 22:25",
-      "pnl": -75.0
-    },
-    {
-      "side": "long",
-      "entry_price": 61090.0,
-      "entry_time": "2026-12-02 22:25",
-      "exit_price": 60965.0,
-      "exit_time": "2026-12-02 23:20",
-      "pnl": -125.0
-    },
-    {
-      "side": "short",
-      "entry_price": 60965.0,
-      "entry_time": "2026-12-02 23:20",
-      "exit_price": 61035.0,
-      "exit_time": "2026-12-03 01:10",
-      "pnl": -70.0
-    },
-    {
-      "side": "long",
-      "entry_price": 61035.0,
-      "entry_time": "2026-12-03 01:10",
-      "exit_price": 61225.0,
-      "exit_time": "2026-12-03 04:00",
-      "pnl": 190.0
-    },
-    {
-      "side": "short",
-      "entry_price": 61225.0,
-      "entry_time": "2026-12-03 04:00",
-      "exit_price": 61265.0,
-      "exit_time": "2026-12-03 04:10",
-      "pnl": -40.0
-    },
-    {
-      "side": "long",
-      "entry_price": 61265.0,
-      "entry_time": "2026-12-03 04:10",
-      "exit_price": 61235.0,
-      "exit_time": "2026-12-03 04:15",
-      "pnl": -30.0
-    },
-    {
-      "side": "short",
-      "entry_price": 61235.0,
-      "entry_time": "2026-12-03 04:15",
-      "exit_price": 61230.0,
-      "exit_time": "2026-12-03 04:20",
-      "pnl": 5.0
-    },
-    {
-      "side": "long",
-      "entry_price": 61230.0,
-      "entry_time": "2026-12-03 04:20",
-      "exit_price": 61215.0,
-      "exit_time": "2026-12-03 04:30",
-      "pnl": -15.0
-    },
-    {
-      "side": "short",
-      "entry_price": 61215.0,
-      "entry_time": "2026-12-03 04:30",
-      "exit_price": 61305.0,
-      "exit_time": "2026-12-03 05:00",
-      "pnl": -90.0
-    },
-    {
-      "side": "long",
-      "entry_price": 61305.0,
-      "entry_time": "2026-12-03 05:00",
-      "exit_price": 61655.0,
-      "exit_time": "2026-12-03 14:30",
-      "pnl": 350.0
-    },
-    {
-      "side": "short",
-      "entry_price": 61655.0,
-      "entry_time": "2026-12-03 14:30",
-      "exit_price": 61730.0,
-      "exit_time": "2026-12-03 15:40",
-      "pnl": -75.0
-    },
-    {
-      "side": "long",
-      "entry_price": 61730.0,
-      "entry_time": "2026-12-03 15:40",
-      "exit_price": 61575.0,
-      "exit_time": "2026-12-03 16:10",
-      "pnl": -155.0
-    },
-    {
-      "side": "short",
-      "entry_price": 61575.0,
-      "entry_time": "2026-12-03 16:10",
-      "exit_price": 61030.0,
-      "exit_time": "2026-12-03 19:30",
-      "pnl": 545.0
-    },
-    {
-      "side": "long",
-      "entry_price": 61030.0,
-      "entry_time": "2026-12-03 19:30",
-      "exit_price": 61835.0,
-      "exit_time": "2026-12-04 01:55",
-      "pnl": 805.0
-    },
-    {
-      "side": "short",
-      "entry_price": 61835.0,
-      "entry_time": "2026-12-04 01:55",
-      "exit_price": 61755.0,
-      "exit_time": "2026-12-04 09:05",
-      "pnl": 80.0
-    },
     {
       "side": "long",
       "entry_price": 61755.0,
@@ -416,1212 +288,1340 @@
       "side": "short",
       "entry_price": 59625.0,
       "entry_time": "2026-12-08 19:00",
-      "exit_price": 59680.0,
-      "exit_time": "2026-12-08 20:15",
-      "pnl": -55.0,
+      "exit_price": 59740.0,
+      "exit_time": "2026-12-08 20:25",
+      "pnl": -115.0
+    },
+    {
+      "side": "long",
+      "entry_price": 59740.0,
+      "entry_time": "2026-12-08 20:25",
+      "exit_price": 59770.0,
+      "exit_time": "2026-12-08 22:20",
+      "pnl": 30.0
+    },
+    {
+      "side": "short",
+      "entry_price": 59770.0,
+      "entry_time": "2026-12-08 22:20",
+      "exit_price": 59305.0,
+      "exit_time": "2026-12-09 02:10",
+      "pnl": 465.0
+    },
+    {
+      "side": "long",
+      "entry_price": 59305.0,
+      "entry_time": "2026-12-09 02:10",
+      "exit_price": 59545.0,
+      "exit_time": "2026-12-09 06:10",
+      "pnl": 240.0
+    },
+    {
+      "side": "short",
+      "entry_price": 59545.0,
+      "entry_time": "2026-12-09 06:10",
+      "exit_price": 59500.0,
+      "exit_time": "2026-12-09 09:30",
+      "pnl": 45.0
+    },
+    {
+      "side": "long",
+      "entry_price": 59500.0,
+      "entry_time": "2026-12-09 09:30",
+      "exit_price": 59410.0,
+      "exit_time": "2026-12-09 11:30",
+      "pnl": -90.0
+    },
+    {
+      "side": "short",
+      "entry_price": 59410.0,
+      "entry_time": "2026-12-09 11:30",
+      "exit_price": 59370.0,
+      "exit_time": "2026-12-09 13:50",
+      "pnl": 40.0
+    },
+    {
+      "side": "long",
+      "entry_price": 59370.0,
+      "entry_time": "2026-12-09 13:50",
+      "exit_price": 59285.0,
+      "exit_time": "2026-12-09 14:20",
+      "pnl": -85.0
+    },
+    {
+      "side": "short",
+      "entry_price": 59285.0,
+      "entry_time": "2026-12-09 14:20",
+      "exit_price": 59330.0,
+      "exit_time": "2026-12-09 15:20",
+      "pnl": -45.0
+    },
+    {
+      "side": "long",
+      "entry_price": 59330.0,
+      "entry_time": "2026-12-09 15:20",
+      "exit_price": 59310.0,
+      "exit_time": "2026-12-09 15:25",
+      "pnl": -20.0
+    },
+    {
+      "side": "short",
+      "entry_price": 59310.0,
+      "entry_time": "2026-12-09 15:25",
+      "exit_price": 59370.0,
+      "exit_time": "2026-12-09 15:30",
+      "pnl": -60.0
+    },
+    {
+      "side": "long",
+      "entry_price": 59370.0,
+      "entry_time": "2026-12-09 15:30",
+      "exit_price": 59360.0,
+      "exit_time": "2026-12-09 17:20",
+      "pnl": -10.0
+    },
+    {
+      "side": "short",
+      "entry_price": 59360.0,
+      "entry_time": "2026-12-09 17:20",
+      "exit_price": 59545.0,
+      "exit_time": "2026-12-09 17:45",
+      "pnl": -185.0
+    },
+    {
+      "side": "long",
+      "entry_price": 59545.0,
+      "entry_time": "2026-12-09 17:45",
+      "exit_price": 59385.0,
+      "exit_time": "2026-12-09 18:20",
+      "pnl": -160.0
+    },
+    {
+      "side": "short",
+      "entry_price": 59385.0,
+      "entry_time": "2026-12-09 18:20",
+      "exit_price": 59370.0,
+      "exit_time": "2026-12-09 20:10",
+      "pnl": 15.0
+    },
+    {
+      "side": "long",
+      "entry_price": 59370.0,
+      "entry_time": "2026-12-09 20:10",
+      "exit_price": 59315.0,
+      "exit_time": "2026-12-09 20:55",
+      "pnl": -55.0
+    },
+    {
+      "side": "short",
+      "entry_price": 59315.0,
+      "entry_time": "2026-12-09 20:55",
+      "exit_price": 59315.0,
+      "exit_time": "2026-12-09 20:55",
+      "pnl": 0.0,
       "forced_exit": true
     }
   ],
   "equity_curve": [
     {
+      "trade_no": 340,
+      "exit_time": "2026-11-10 00:45",
+      "cumulative_pnl": -12435.0,
+      "drawdown": -12410.0
+    },
+    {
+      "trade_no": 341,
+      "exit_time": "2026-11-10 03:45",
+      "cumulative_pnl": -12585.0,
+      "drawdown": -12560.0
+    },
+    {
+      "trade_no": 342,
+      "exit_time": "2026-11-10 04:25",
+      "cumulative_pnl": -12665.0,
+      "drawdown": -12640.0
+    },
+    {
+      "trade_no": 343,
+      "exit_time": "2026-11-10 04:30",
+      "cumulative_pnl": -12710.0,
+      "drawdown": -12685.0
+    },
+    {
+      "trade_no": 344,
+      "exit_time": "2026-11-10 11:50",
+      "cumulative_pnl": -12925.0,
+      "drawdown": -12900.0
+    },
+    {
+      "trade_no": 345,
+      "exit_time": "2026-11-10 13:35",
+      "cumulative_pnl": -12765.0,
+      "drawdown": -12740.0
+    },
+    {
       "trade_no": 346,
-      "exit_time": "2026-11-06 23:10",
-      "cumulative_pnl": -13145.0,
-      "drawdown": -13205.0
+      "exit_time": "2026-11-10 15:35",
+      "cumulative_pnl": -12720.0,
+      "drawdown": -12695.0
     },
     {
       "trade_no": 347,
-      "exit_time": "2026-11-06 23:40",
-      "cumulative_pnl": -13395.0,
-      "drawdown": -13455.0
+      "exit_time": "2026-11-10 17:15",
+      "cumulative_pnl": -12750.0,
+      "drawdown": -12725.0
     },
     {
       "trade_no": 348,
-      "exit_time": "2026-11-07 00:35",
-      "cumulative_pnl": -13610.0,
-      "drawdown": -13670.0
+      "exit_time": "2026-11-10 18:15",
+      "cumulative_pnl": -12840.0,
+      "drawdown": -12815.0
     },
     {
       "trade_no": 349,
-      "exit_time": "2026-11-07 00:55",
-      "cumulative_pnl": -13895.0,
-      "drawdown": -13955.0
+      "exit_time": "2026-11-10 18:35",
+      "cumulative_pnl": -12960.0,
+      "drawdown": -12935.0
     },
     {
       "trade_no": 350,
-      "exit_time": "2026-11-07 02:20",
-      "cumulative_pnl": -13965.0,
-      "drawdown": -14025.0
+      "exit_time": "2026-11-10 19:10",
+      "cumulative_pnl": -13065.0,
+      "drawdown": -13040.0
     },
     {
       "trade_no": 351,
-      "exit_time": "2026-11-07 03:50",
-      "cumulative_pnl": -13770.0,
-      "drawdown": -13830.0
+      "exit_time": "2026-11-10 23:35",
+      "cumulative_pnl": -12860.0,
+      "drawdown": -12835.0
     },
     {
       "trade_no": 352,
-      "exit_time": "2026-11-07 04:50",
-      "cumulative_pnl": -13915.0,
-      "drawdown": -13975.0
+      "exit_time": "2026-11-11 00:55",
+      "cumulative_pnl": -12745.0,
+      "drawdown": -12720.0
     },
     {
       "trade_no": 353,
-      "exit_time": "2026-11-07 04:55",
-      "cumulative_pnl": -14060.0,
-      "drawdown": -14120.0
+      "exit_time": "2026-11-11 03:45",
+      "cumulative_pnl": -12485.0,
+      "drawdown": -12460.0
     },
     {
       "trade_no": 354,
-      "exit_time": "2026-11-07 05:45",
-      "cumulative_pnl": -14170.0,
-      "drawdown": -14230.0
+      "exit_time": "2026-11-11 05:10",
+      "cumulative_pnl": -12450.0,
+      "drawdown": -12425.0
     },
     {
       "trade_no": 355,
-      "exit_time": "2026-11-07 06:15",
-      "cumulative_pnl": -14285.0,
-      "drawdown": -14345.0
-    },
-    {
-      "trade_no": 356,
-      "exit_time": "2026-11-07 06:25",
-      "cumulative_pnl": -14420.0,
-      "drawdown": -14480.0
-    },
-    {
-      "trade_no": 357,
-      "exit_time": "2026-11-09 09:15",
-      "cumulative_pnl": -14815.0,
-      "drawdown": -14875.0
-    },
-    {
-      "trade_no": 358,
-      "exit_time": "2026-11-09 11:35",
-      "cumulative_pnl": -13935.0,
-      "drawdown": -13995.0
-    },
-    {
-      "trade_no": 359,
-      "exit_time": "2026-11-09 12:45",
-      "cumulative_pnl": -13940.0,
-      "drawdown": -14000.0
-    },
-    {
-      "trade_no": 360,
-      "exit_time": "2026-11-09 21:00",
-      "cumulative_pnl": -14345.0,
-      "drawdown": -14405.0
-    },
-    {
-      "trade_no": 361,
-      "exit_time": "2026-11-09 21:05",
-      "cumulative_pnl": -14380.0,
-      "drawdown": -14440.0
-    },
-    {
-      "trade_no": 362,
-      "exit_time": "2026-11-10 00:45",
-      "cumulative_pnl": -12925.0,
-      "drawdown": -12985.0
-    },
-    {
-      "trade_no": 363,
-      "exit_time": "2026-11-10 03:45",
-      "cumulative_pnl": -13075.0,
-      "drawdown": -13135.0
-    },
-    {
-      "trade_no": 364,
-      "exit_time": "2026-11-10 04:25",
-      "cumulative_pnl": -13155.0,
-      "drawdown": -13215.0
-    },
-    {
-      "trade_no": 365,
-      "exit_time": "2026-11-10 04:30",
-      "cumulative_pnl": -13200.0,
-      "drawdown": -13260.0
-    },
-    {
-      "trade_no": 366,
-      "exit_time": "2026-11-10 11:50",
-      "cumulative_pnl": -13415.0,
-      "drawdown": -13475.0
-    },
-    {
-      "trade_no": 367,
-      "exit_time": "2026-11-10 13:35",
-      "cumulative_pnl": -13255.0,
-      "drawdown": -13315.0
-    },
-    {
-      "trade_no": 368,
-      "exit_time": "2026-11-10 15:35",
-      "cumulative_pnl": -13210.0,
-      "drawdown": -13270.0
-    },
-    {
-      "trade_no": 369,
-      "exit_time": "2026-11-10 17:15",
-      "cumulative_pnl": -13240.0,
-      "drawdown": -13300.0
-    },
-    {
-      "trade_no": 370,
-      "exit_time": "2026-11-10 18:15",
-      "cumulative_pnl": -13330.0,
-      "drawdown": -13390.0
-    },
-    {
-      "trade_no": 371,
-      "exit_time": "2026-11-10 18:35",
-      "cumulative_pnl": -13450.0,
-      "drawdown": -13510.0
-    },
-    {
-      "trade_no": 372,
-      "exit_time": "2026-11-10 19:10",
-      "cumulative_pnl": -13555.0,
-      "drawdown": -13615.0
-    },
-    {
-      "trade_no": 373,
-      "exit_time": "2026-11-10 23:35",
-      "cumulative_pnl": -13350.0,
-      "drawdown": -13410.0
-    },
-    {
-      "trade_no": 374,
-      "exit_time": "2026-11-11 00:55",
-      "cumulative_pnl": -13235.0,
-      "drawdown": -13295.0
-    },
-    {
-      "trade_no": 375,
-      "exit_time": "2026-11-11 03:45",
-      "cumulative_pnl": -12975.0,
-      "drawdown": -13035.0
-    },
-    {
-      "trade_no": 376,
-      "exit_time": "2026-11-11 05:10",
-      "cumulative_pnl": -12940.0,
-      "drawdown": -13000.0
-    },
-    {
-      "trade_no": 377,
       "exit_time": "2026-11-11 05:25",
-      "cumulative_pnl": -13040.0,
-      "drawdown": -13100.0
-    },
-    {
-      "trade_no": 378,
-      "exit_time": "2026-11-11 11:55",
-      "cumulative_pnl": -12145.0,
-      "drawdown": -12205.0
-    },
-    {
-      "trade_no": 379,
-      "exit_time": "2026-11-11 15:25",
       "cumulative_pnl": -12550.0,
-      "drawdown": -12610.0
-    },
-    {
-      "trade_no": 380,
-      "exit_time": "2026-11-11 16:05",
-      "cumulative_pnl": -12645.0,
-      "drawdown": -12705.0
-    },
-    {
-      "trade_no": 381,
-      "exit_time": "2026-11-11 17:00",
-      "cumulative_pnl": -12810.0,
-      "drawdown": -12870.0
-    },
-    {
-      "trade_no": 382,
-      "exit_time": "2026-11-11 21:40",
-      "cumulative_pnl": -12320.0,
-      "drawdown": -12380.0
-    },
-    {
-      "trade_no": 383,
-      "exit_time": "2026-11-11 22:25",
-      "cumulative_pnl": -12325.0,
-      "drawdown": -12385.0
-    },
-    {
-      "trade_no": 384,
-      "exit_time": "2026-11-11 22:40",
-      "cumulative_pnl": -12410.0,
-      "drawdown": -12470.0
-    },
-    {
-      "trade_no": 385,
-      "exit_time": "2026-11-12 00:15",
-      "cumulative_pnl": -12405.0,
-      "drawdown": -12465.0
-    },
-    {
-      "trade_no": 386,
-      "exit_time": "2026-11-12 03:15",
-      "cumulative_pnl": -11995.0,
-      "drawdown": -12055.0
-    },
-    {
-      "trade_no": 387,
-      "exit_time": "2026-11-12 03:25",
-      "cumulative_pnl": -12010.0,
-      "drawdown": -12070.0
-    },
-    {
-      "trade_no": 388,
-      "exit_time": "2026-11-12 03:50",
-      "cumulative_pnl": -12045.0,
-      "drawdown": -12105.0
-    },
-    {
-      "trade_no": 389,
-      "exit_time": "2026-11-12 06:50",
-      "cumulative_pnl": -11785.0,
-      "drawdown": -11845.0
-    },
-    {
-      "trade_no": 390,
-      "exit_time": "2026-11-12 10:05",
-      "cumulative_pnl": -12315.0,
-      "drawdown": -12375.0
-    },
-    {
-      "trade_no": 391,
-      "exit_time": "2026-11-12 10:10",
-      "cumulative_pnl": -12360.0,
-      "drawdown": -12420.0
-    },
-    {
-      "trade_no": 392,
-      "exit_time": "2026-11-12 10:20",
-      "cumulative_pnl": -12360.0,
-      "drawdown": -12420.0
-    },
-    {
-      "trade_no": 393,
-      "exit_time": "2026-11-12 10:30",
-      "cumulative_pnl": -12465.0,
       "drawdown": -12525.0
     },
     {
-      "trade_no": 394,
-      "exit_time": "2026-11-12 12:25",
-      "cumulative_pnl": -12430.0,
-      "drawdown": -12490.0
+      "trade_no": 356,
+      "exit_time": "2026-11-11 11:55",
+      "cumulative_pnl": -11655.0,
+      "drawdown": -11630.0
     },
     {
-      "trade_no": 395,
-      "exit_time": "2026-11-12 15:05",
-      "cumulative_pnl": -11640.0,
-      "drawdown": -11700.0
+      "trade_no": 357,
+      "exit_time": "2026-11-11 15:25",
+      "cumulative_pnl": -12060.0,
+      "drawdown": -12035.0
     },
     {
-      "trade_no": 396,
-      "exit_time": "2026-11-12 16:50",
-      "cumulative_pnl": -11680.0,
-      "drawdown": -11740.0
+      "trade_no": 358,
+      "exit_time": "2026-11-11 16:05",
+      "cumulative_pnl": -12155.0,
+      "drawdown": -12130.0
     },
     {
-      "trade_no": 397,
-      "exit_time": "2026-11-12 17:05",
-      "cumulative_pnl": -11760.0,
-      "drawdown": -11820.0
+      "trade_no": 359,
+      "exit_time": "2026-11-11 17:00",
+      "cumulative_pnl": -12320.0,
+      "drawdown": -12295.0
     },
     {
-      "trade_no": 398,
-      "exit_time": "2026-11-12 17:45",
+      "trade_no": 360,
+      "exit_time": "2026-11-11 21:40",
+      "cumulative_pnl": -11830.0,
+      "drawdown": -11805.0
+    },
+    {
+      "trade_no": 361,
+      "exit_time": "2026-11-11 22:25",
+      "cumulative_pnl": -11835.0,
+      "drawdown": -11810.0
+    },
+    {
+      "trade_no": 362,
+      "exit_time": "2026-11-11 22:40",
+      "cumulative_pnl": -11920.0,
+      "drawdown": -11895.0
+    },
+    {
+      "trade_no": 363,
+      "exit_time": "2026-11-12 00:15",
+      "cumulative_pnl": -11915.0,
+      "drawdown": -11890.0
+    },
+    {
+      "trade_no": 364,
+      "exit_time": "2026-11-12 03:15",
+      "cumulative_pnl": -11505.0,
+      "drawdown": -11480.0
+    },
+    {
+      "trade_no": 365,
+      "exit_time": "2026-11-12 03:25",
+      "cumulative_pnl": -11520.0,
+      "drawdown": -11495.0
+    },
+    {
+      "trade_no": 366,
+      "exit_time": "2026-11-12 03:50",
+      "cumulative_pnl": -11555.0,
+      "drawdown": -11530.0
+    },
+    {
+      "trade_no": 367,
+      "exit_time": "2026-11-12 06:50",
+      "cumulative_pnl": -11295.0,
+      "drawdown": -11270.0
+    },
+    {
+      "trade_no": 368,
+      "exit_time": "2026-11-12 10:05",
       "cumulative_pnl": -11825.0,
-      "drawdown": -11885.0
+      "drawdown": -11800.0
     },
     {
-      "trade_no": 399,
-      "exit_time": "2026-11-12 17:55",
-      "cumulative_pnl": -11890.0,
+      "trade_no": 369,
+      "exit_time": "2026-11-12 10:10",
+      "cumulative_pnl": -11870.0,
+      "drawdown": -11845.0
+    },
+    {
+      "trade_no": 370,
+      "exit_time": "2026-11-12 10:20",
+      "cumulative_pnl": -11870.0,
+      "drawdown": -11845.0
+    },
+    {
+      "trade_no": 371,
+      "exit_time": "2026-11-12 10:30",
+      "cumulative_pnl": -11975.0,
       "drawdown": -11950.0
     },
     {
-      "trade_no": 400,
+      "trade_no": 372,
+      "exit_time": "2026-11-12 12:25",
+      "cumulative_pnl": -11940.0,
+      "drawdown": -11915.0
+    },
+    {
+      "trade_no": 373,
+      "exit_time": "2026-11-12 15:05",
+      "cumulative_pnl": -11150.0,
+      "drawdown": -11125.0
+    },
+    {
+      "trade_no": 374,
+      "exit_time": "2026-11-12 16:50",
+      "cumulative_pnl": -11190.0,
+      "drawdown": -11165.0
+    },
+    {
+      "trade_no": 375,
+      "exit_time": "2026-11-12 17:05",
+      "cumulative_pnl": -11270.0,
+      "drawdown": -11245.0
+    },
+    {
+      "trade_no": 376,
+      "exit_time": "2026-11-12 17:45",
+      "cumulative_pnl": -11335.0,
+      "drawdown": -11310.0
+    },
+    {
+      "trade_no": 377,
+      "exit_time": "2026-11-12 17:55",
+      "cumulative_pnl": -11400.0,
+      "drawdown": -11375.0
+    },
+    {
+      "trade_no": 378,
       "exit_time": "2026-11-13 12:05",
-      "cumulative_pnl": -10965.0,
-      "drawdown": -11025.0
+      "cumulative_pnl": -10475.0,
+      "drawdown": -10450.0
     },
     {
-      "trade_no": 401,
+      "trade_no": 379,
       "exit_time": "2026-11-13 13:35",
-      "cumulative_pnl": -10575.0,
-      "drawdown": -10635.0
+      "cumulative_pnl": -10085.0,
+      "drawdown": -10060.0
     },
     {
-      "trade_no": 402,
+      "trade_no": 380,
       "exit_time": "2026-11-13 21:35",
-      "cumulative_pnl": -10465.0,
-      "drawdown": -10525.0
+      "cumulative_pnl": -9975.0,
+      "drawdown": -9950.0
     },
     {
-      "trade_no": 403,
+      "trade_no": 381,
       "exit_time": "2026-11-16 16:05",
-      "cumulative_pnl": -8815.0,
-      "drawdown": -8875.0
+      "cumulative_pnl": -8325.0,
+      "drawdown": -8300.0
     },
     {
-      "trade_no": 404,
+      "trade_no": 382,
       "exit_time": "2026-11-16 20:45",
-      "cumulative_pnl": -8725.0,
-      "drawdown": -8785.0
+      "cumulative_pnl": -8235.0,
+      "drawdown": -8210.0
     },
     {
-      "trade_no": 405,
+      "trade_no": 383,
       "exit_time": "2026-11-16 22:45",
-      "cumulative_pnl": -8490.0,
-      "drawdown": -8550.0
+      "cumulative_pnl": -8000.0,
+      "drawdown": -7975.0
     },
     {
-      "trade_no": 406,
+      "trade_no": 384,
       "exit_time": "2026-11-17 02:20",
-      "cumulative_pnl": -8425.0,
-      "drawdown": -8485.0
-    },
-    {
-      "trade_no": 407,
-      "exit_time": "2026-11-17 05:10",
-      "cumulative_pnl": -8025.0,
-      "drawdown": -8085.0
-    },
-    {
-      "trade_no": 408,
-      "exit_time": "2026-11-17 05:15",
-      "cumulative_pnl": -8020.0,
-      "drawdown": -8080.0
-    },
-    {
-      "trade_no": 409,
-      "exit_time": "2026-11-17 12:20",
-      "cumulative_pnl": -7825.0,
-      "drawdown": -7885.0
-    },
-    {
-      "trade_no": 410,
-      "exit_time": "2026-11-17 12:55",
-      "cumulative_pnl": -8115.0,
-      "drawdown": -8175.0
-    },
-    {
-      "trade_no": 411,
-      "exit_time": "2026-11-17 13:40",
-      "cumulative_pnl": -8320.0,
-      "drawdown": -8380.0
-    },
-    {
-      "trade_no": 412,
-      "exit_time": "2026-11-17 14:10",
-      "cumulative_pnl": -8535.0,
-      "drawdown": -8595.0
-    },
-    {
-      "trade_no": 413,
-      "exit_time": "2026-11-17 14:30",
-      "cumulative_pnl": -8755.0,
-      "drawdown": -8815.0
-    },
-    {
-      "trade_no": 414,
-      "exit_time": "2026-11-17 15:20",
-      "cumulative_pnl": -8865.0,
-      "drawdown": -8925.0
-    },
-    {
-      "trade_no": 415,
-      "exit_time": "2026-11-18 05:35",
-      "cumulative_pnl": -8535.0,
-      "drawdown": -8595.0
-    },
-    {
-      "trade_no": 416,
-      "exit_time": "2026-11-18 09:15",
-      "cumulative_pnl": -7665.0,
-      "drawdown": -7725.0
-    },
-    {
-      "trade_no": 417,
-      "exit_time": "2026-11-18 15:15",
-      "cumulative_pnl": -7345.0,
-      "drawdown": -7405.0
-    },
-    {
-      "trade_no": 418,
-      "exit_time": "2026-11-19 00:30",
-      "cumulative_pnl": -7835.0,
-      "drawdown": -7895.0
-    },
-    {
-      "trade_no": 419,
-      "exit_time": "2026-11-19 05:55",
       "cumulative_pnl": -7935.0,
-      "drawdown": -7995.0
+      "drawdown": -7910.0
     },
     {
-      "trade_no": 420,
-      "exit_time": "2026-11-19 21:10",
-      "cumulative_pnl": -6770.0,
+      "trade_no": 385,
+      "exit_time": "2026-11-17 05:10",
+      "cumulative_pnl": -7535.0,
+      "drawdown": -7510.0
+    },
+    {
+      "trade_no": 386,
+      "exit_time": "2026-11-17 05:15",
+      "cumulative_pnl": -7530.0,
+      "drawdown": -7505.0
+    },
+    {
+      "trade_no": 387,
+      "exit_time": "2026-11-17 12:20",
+      "cumulative_pnl": -7335.0,
+      "drawdown": -7310.0
+    },
+    {
+      "trade_no": 388,
+      "exit_time": "2026-11-17 12:55",
+      "cumulative_pnl": -7625.0,
+      "drawdown": -7600.0
+    },
+    {
+      "trade_no": 389,
+      "exit_time": "2026-11-17 13:40",
+      "cumulative_pnl": -7830.0,
+      "drawdown": -7805.0
+    },
+    {
+      "trade_no": 390,
+      "exit_time": "2026-11-17 14:10",
+      "cumulative_pnl": -8045.0,
+      "drawdown": -8020.0
+    },
+    {
+      "trade_no": 391,
+      "exit_time": "2026-11-17 14:30",
+      "cumulative_pnl": -8265.0,
+      "drawdown": -8240.0
+    },
+    {
+      "trade_no": 392,
+      "exit_time": "2026-11-17 15:20",
+      "cumulative_pnl": -8375.0,
+      "drawdown": -8350.0
+    },
+    {
+      "trade_no": 393,
+      "exit_time": "2026-11-18 05:35",
+      "cumulative_pnl": -8045.0,
+      "drawdown": -8020.0
+    },
+    {
+      "trade_no": 394,
+      "exit_time": "2026-11-18 09:15",
+      "cumulative_pnl": -7175.0,
+      "drawdown": -7150.0
+    },
+    {
+      "trade_no": 395,
+      "exit_time": "2026-11-18 15:15",
+      "cumulative_pnl": -6855.0,
       "drawdown": -6830.0
     },
     {
-      "trade_no": 421,
+      "trade_no": 396,
+      "exit_time": "2026-11-19 00:30",
+      "cumulative_pnl": -7345.0,
+      "drawdown": -7320.0
+    },
+    {
+      "trade_no": 397,
+      "exit_time": "2026-11-19 05:55",
+      "cumulative_pnl": -7445.0,
+      "drawdown": -7420.0
+    },
+    {
+      "trade_no": 398,
+      "exit_time": "2026-11-19 21:10",
+      "cumulative_pnl": -6280.0,
+      "drawdown": -6255.0
+    },
+    {
+      "trade_no": 399,
       "exit_time": "2026-11-19 23:00",
-      "cumulative_pnl": -6830.0,
-      "drawdown": -6890.0
+      "cumulative_pnl": -6340.0,
+      "drawdown": -6315.0
+    },
+    {
+      "trade_no": 400,
+      "exit_time": "2026-11-20 04:00",
+      "cumulative_pnl": -8160.0,
+      "drawdown": -8135.0
+    },
+    {
+      "trade_no": 401,
+      "exit_time": "2026-11-20 12:35",
+      "cumulative_pnl": -6850.0,
+      "drawdown": -6825.0
+    },
+    {
+      "trade_no": 402,
+      "exit_time": "2026-11-20 13:15",
+      "cumulative_pnl": -7100.0,
+      "drawdown": -7075.0
+    },
+    {
+      "trade_no": 403,
+      "exit_time": "2026-11-20 15:05",
+      "cumulative_pnl": -7120.0,
+      "drawdown": -7095.0
+    },
+    {
+      "trade_no": 404,
+      "exit_time": "2026-11-20 15:25",
+      "cumulative_pnl": -7305.0,
+      "drawdown": -7280.0
+    },
+    {
+      "trade_no": 405,
+      "exit_time": "2026-11-20 19:30",
+      "cumulative_pnl": -7730.0,
+      "drawdown": -7705.0
+    },
+    {
+      "trade_no": 406,
+      "exit_time": "2026-11-20 20:25",
+      "cumulative_pnl": -7970.0,
+      "drawdown": -7945.0
+    },
+    {
+      "trade_no": 407,
+      "exit_time": "2026-11-20 23:00",
+      "cumulative_pnl": -7830.0,
+      "drawdown": -7805.0
+    },
+    {
+      "trade_no": 408,
+      "exit_time": "2026-11-21 03:45",
+      "cumulative_pnl": -9075.0,
+      "drawdown": -9050.0
+    },
+    {
+      "trade_no": 409,
+      "exit_time": "2026-11-21 03:50",
+      "cumulative_pnl": -9300.0,
+      "drawdown": -9275.0
+    },
+    {
+      "trade_no": 410,
+      "exit_time": "2026-11-21 04:15",
+      "cumulative_pnl": -9795.0,
+      "drawdown": -9770.0
+    },
+    {
+      "trade_no": 411,
+      "exit_time": "2026-11-21 06:35",
+      "cumulative_pnl": -9545.0,
+      "drawdown": -9520.0
+    },
+    {
+      "trade_no": 412,
+      "exit_time": "2026-11-23 11:00",
+      "cumulative_pnl": -8200.0,
+      "drawdown": -8175.0
+    },
+    {
+      "trade_no": 413,
+      "exit_time": "2026-11-23 12:20",
+      "cumulative_pnl": -8265.0,
+      "drawdown": -8240.0
+    },
+    {
+      "trade_no": 414,
+      "exit_time": "2026-11-23 13:50",
+      "cumulative_pnl": -8410.0,
+      "drawdown": -8385.0
+    },
+    {
+      "trade_no": 415,
+      "exit_time": "2026-11-23 14:35",
+      "cumulative_pnl": -8565.0,
+      "drawdown": -8540.0
+    },
+    {
+      "trade_no": 416,
+      "exit_time": "2026-11-23 15:35",
+      "cumulative_pnl": -8695.0,
+      "drawdown": -8670.0
+    },
+    {
+      "trade_no": 417,
+      "exit_time": "2026-11-23 16:00",
+      "cumulative_pnl": -8755.0,
+      "drawdown": -8730.0
+    },
+    {
+      "trade_no": 418,
+      "exit_time": "2026-11-23 16:15",
+      "cumulative_pnl": -8740.0,
+      "drawdown": -8715.0
+    },
+    {
+      "trade_no": 419,
+      "exit_time": "2026-11-23 16:25",
+      "cumulative_pnl": -8785.0,
+      "drawdown": -8760.0
+    },
+    {
+      "trade_no": 420,
+      "exit_time": "2026-11-23 18:55",
+      "cumulative_pnl": -8700.0,
+      "drawdown": -8675.0
+    },
+    {
+      "trade_no": 421,
+      "exit_time": "2026-11-23 19:15",
+      "cumulative_pnl": -8820.0,
+      "drawdown": -8795.0
     },
     {
       "trade_no": 422,
-      "exit_time": "2026-11-20 04:00",
-      "cumulative_pnl": -8650.0,
-      "drawdown": -8710.0
+      "exit_time": "2026-11-23 22:30",
+      "cumulative_pnl": -8960.0,
+      "drawdown": -8935.0
     },
     {
       "trade_no": 423,
-      "exit_time": "2026-11-20 12:35",
-      "cumulative_pnl": -7340.0,
-      "drawdown": -7400.0
+      "exit_time": "2026-11-24 03:30",
+      "cumulative_pnl": -10875.0,
+      "drawdown": -10850.0
     },
     {
       "trade_no": 424,
-      "exit_time": "2026-11-20 13:15",
-      "cumulative_pnl": -7590.0,
-      "drawdown": -7650.0
+      "exit_time": "2026-11-24 03:40",
+      "cumulative_pnl": -11010.0,
+      "drawdown": -10985.0
     },
     {
       "trade_no": 425,
-      "exit_time": "2026-11-20 15:05",
-      "cumulative_pnl": -7610.0,
-      "drawdown": -7670.0
+      "exit_time": "2026-11-24 04:20",
+      "cumulative_pnl": -11075.0,
+      "drawdown": -11050.0
     },
     {
       "trade_no": 426,
-      "exit_time": "2026-11-20 15:25",
-      "cumulative_pnl": -7795.0,
-      "drawdown": -7855.0
+      "exit_time": "2026-11-24 04:35",
+      "cumulative_pnl": -11310.0,
+      "drawdown": -11285.0
     },
     {
       "trade_no": 427,
-      "exit_time": "2026-11-20 19:30",
-      "cumulative_pnl": -8220.0,
-      "drawdown": -8280.0
+      "exit_time": "2026-11-24 06:05",
+      "cumulative_pnl": -11440.0,
+      "drawdown": -11415.0
     },
     {
       "trade_no": 428,
-      "exit_time": "2026-11-20 20:25",
-      "cumulative_pnl": -8460.0,
-      "drawdown": -8520.0
+      "exit_time": "2026-11-24 08:30",
+      "cumulative_pnl": -11725.0,
+      "drawdown": -11700.0
     },
     {
       "trade_no": 429,
-      "exit_time": "2026-11-20 23:00",
-      "cumulative_pnl": -8320.0,
-      "drawdown": -8380.0
+      "exit_time": "2026-11-24 09:10",
+      "cumulative_pnl": -11980.0,
+      "drawdown": -11955.0
     },
     {
       "trade_no": 430,
-      "exit_time": "2026-11-21 03:45",
-      "cumulative_pnl": -9565.0,
-      "drawdown": -9625.0
+      "exit_time": "2026-11-24 11:00",
+      "cumulative_pnl": -11535.0,
+      "drawdown": -11510.0
     },
     {
       "trade_no": 431,
-      "exit_time": "2026-11-21 03:50",
-      "cumulative_pnl": -9790.0,
-      "drawdown": -9850.0
+      "exit_time": "2026-11-24 12:40",
+      "cumulative_pnl": -11920.0,
+      "drawdown": -11895.0
     },
     {
       "trade_no": 432,
-      "exit_time": "2026-11-21 04:15",
-      "cumulative_pnl": -10285.0,
-      "drawdown": -10345.0
+      "exit_time": "2026-11-24 16:30",
+      "cumulative_pnl": -11990.0,
+      "drawdown": -11965.0
     },
     {
       "trade_no": 433,
-      "exit_time": "2026-11-21 06:35",
-      "cumulative_pnl": -10035.0,
-      "drawdown": -10095.0
+      "exit_time": "2026-11-24 16:50",
+      "cumulative_pnl": -12075.0,
+      "drawdown": -12050.0
     },
     {
       "trade_no": 434,
-      "exit_time": "2026-11-23 11:00",
-      "cumulative_pnl": -8690.0,
-      "drawdown": -8750.0
+      "exit_time": "2026-11-24 21:10",
+      "cumulative_pnl": -13140.0,
+      "drawdown": -13115.0
     },
     {
       "trade_no": 435,
-      "exit_time": "2026-11-23 12:20",
-      "cumulative_pnl": -8755.0,
-      "drawdown": -8815.0
+      "exit_time": "2026-11-24 21:50",
+      "cumulative_pnl": -13220.0,
+      "drawdown": -13195.0
     },
     {
       "trade_no": 436,
-      "exit_time": "2026-11-23 13:50",
-      "cumulative_pnl": -8900.0,
-      "drawdown": -8960.0
+      "exit_time": "2026-11-25 04:00",
+      "cumulative_pnl": -13620.0,
+      "drawdown": -13595.0
     },
     {
       "trade_no": 437,
-      "exit_time": "2026-11-23 14:35",
-      "cumulative_pnl": -9055.0,
-      "drawdown": -9115.0
+      "exit_time": "2026-11-25 04:20",
+      "cumulative_pnl": -13760.0,
+      "drawdown": -13735.0
     },
     {
       "trade_no": 438,
-      "exit_time": "2026-11-23 15:35",
-      "cumulative_pnl": -9185.0,
-      "drawdown": -9245.0
+      "exit_time": "2026-11-25 04:40",
+      "cumulative_pnl": -13855.0,
+      "drawdown": -13830.0
     },
     {
       "trade_no": 439,
-      "exit_time": "2026-11-23 16:00",
-      "cumulative_pnl": -9245.0,
-      "drawdown": -9305.0
+      "exit_time": "2026-11-25 06:25",
+      "cumulative_pnl": -13805.0,
+      "drawdown": -13780.0
     },
     {
       "trade_no": 440,
-      "exit_time": "2026-11-23 16:15",
-      "cumulative_pnl": -9230.0,
-      "drawdown": -9290.0
+      "exit_time": "2026-11-25 08:35",
+      "cumulative_pnl": -13855.0,
+      "drawdown": -13830.0
     },
     {
       "trade_no": 441,
-      "exit_time": "2026-11-23 16:25",
-      "cumulative_pnl": -9275.0,
-      "drawdown": -9335.0
+      "exit_time": "2026-11-25 10:25",
+      "cumulative_pnl": -13755.0,
+      "drawdown": -13730.0
     },
     {
       "trade_no": 442,
-      "exit_time": "2026-11-23 18:55",
-      "cumulative_pnl": -9190.0,
-      "drawdown": -9250.0
+      "exit_time": "2026-11-25 10:40",
+      "cumulative_pnl": -14040.0,
+      "drawdown": -14015.0
     },
     {
       "trade_no": 443,
-      "exit_time": "2026-11-23 19:15",
-      "cumulative_pnl": -9310.0,
-      "drawdown": -9370.0
+      "exit_time": "2026-11-25 12:30",
+      "cumulative_pnl": -13925.0,
+      "drawdown": -13900.0
     },
     {
       "trade_no": 444,
-      "exit_time": "2026-11-23 22:30",
-      "cumulative_pnl": -9450.0,
-      "drawdown": -9510.0
+      "exit_time": "2026-11-25 14:25",
+      "cumulative_pnl": -13850.0,
+      "drawdown": -13825.0
     },
     {
       "trade_no": 445,
-      "exit_time": "2026-11-24 03:30",
-      "cumulative_pnl": -11365.0,
-      "drawdown": -11425.0
+      "exit_time": "2026-11-26 00:15",
+      "cumulative_pnl": -12665.0,
+      "drawdown": -12640.0
     },
     {
       "trade_no": 446,
-      "exit_time": "2026-11-24 03:40",
-      "cumulative_pnl": -11500.0,
-      "drawdown": -11560.0
+      "exit_time": "2026-11-26 00:20",
+      "cumulative_pnl": -12755.0,
+      "drawdown": -12730.0
     },
     {
       "trade_no": 447,
-      "exit_time": "2026-11-24 04:20",
-      "cumulative_pnl": -11565.0,
-      "drawdown": -11625.0
+      "exit_time": "2026-11-26 06:00",
+      "cumulative_pnl": -14480.0,
+      "drawdown": -14455.0
     },
     {
       "trade_no": 448,
-      "exit_time": "2026-11-24 04:35",
-      "cumulative_pnl": -11800.0,
-      "drawdown": -11860.0
+      "exit_time": "2026-11-26 06:55",
+      "cumulative_pnl": -14655.0,
+      "drawdown": -14630.0
     },
     {
       "trade_no": 449,
-      "exit_time": "2026-11-24 06:05",
-      "cumulative_pnl": -11930.0,
-      "drawdown": -11990.0
-    },
-    {
-      "trade_no": 450,
-      "exit_time": "2026-11-24 08:30",
-      "cumulative_pnl": -12215.0,
-      "drawdown": -12275.0
-    },
-    {
-      "trade_no": 451,
-      "exit_time": "2026-11-24 09:10",
-      "cumulative_pnl": -12470.0,
-      "drawdown": -12530.0
-    },
-    {
-      "trade_no": 452,
-      "exit_time": "2026-11-24 11:00",
-      "cumulative_pnl": -12025.0,
-      "drawdown": -12085.0
-    },
-    {
-      "trade_no": 453,
-      "exit_time": "2026-11-24 12:40",
-      "cumulative_pnl": -12410.0,
-      "drawdown": -12470.0
-    },
-    {
-      "trade_no": 454,
-      "exit_time": "2026-11-24 16:30",
-      "cumulative_pnl": -12480.0,
-      "drawdown": -12540.0
-    },
-    {
-      "trade_no": 455,
-      "exit_time": "2026-11-24 16:50",
-      "cumulative_pnl": -12565.0,
-      "drawdown": -12625.0
-    },
-    {
-      "trade_no": 456,
-      "exit_time": "2026-11-24 21:10",
-      "cumulative_pnl": -13630.0,
-      "drawdown": -13690.0
-    },
-    {
-      "trade_no": 457,
-      "exit_time": "2026-11-24 21:50",
-      "cumulative_pnl": -13710.0,
-      "drawdown": -13770.0
-    },
-    {
-      "trade_no": 458,
-      "exit_time": "2026-11-25 04:00",
-      "cumulative_pnl": -14110.0,
-      "drawdown": -14170.0
-    },
-    {
-      "trade_no": 459,
-      "exit_time": "2026-11-25 04:20",
-      "cumulative_pnl": -14250.0,
-      "drawdown": -14310.0
-    },
-    {
-      "trade_no": 460,
-      "exit_time": "2026-11-25 04:40",
-      "cumulative_pnl": -14345.0,
-      "drawdown": -14405.0
-    },
-    {
-      "trade_no": 461,
-      "exit_time": "2026-11-25 06:25",
-      "cumulative_pnl": -14295.0,
-      "drawdown": -14355.0
-    },
-    {
-      "trade_no": 462,
-      "exit_time": "2026-11-25 08:35",
-      "cumulative_pnl": -14345.0,
-      "drawdown": -14405.0
-    },
-    {
-      "trade_no": 463,
-      "exit_time": "2026-11-25 10:25",
-      "cumulative_pnl": -14245.0,
-      "drawdown": -14305.0
-    },
-    {
-      "trade_no": 464,
-      "exit_time": "2026-11-25 10:40",
-      "cumulative_pnl": -14530.0,
-      "drawdown": -14590.0
-    },
-    {
-      "trade_no": 465,
-      "exit_time": "2026-11-25 12:30",
-      "cumulative_pnl": -14415.0,
-      "drawdown": -14475.0
-    },
-    {
-      "trade_no": 466,
-      "exit_time": "2026-11-25 14:25",
-      "cumulative_pnl": -14340.0,
-      "drawdown": -14400.0
-    },
-    {
-      "trade_no": 467,
-      "exit_time": "2026-11-26 00:15",
-      "cumulative_pnl": -13155.0,
-      "drawdown": -13215.0
-    },
-    {
-      "trade_no": 468,
-      "exit_time": "2026-11-26 00:20",
-      "cumulative_pnl": -13245.0,
-      "drawdown": -13305.0
-    },
-    {
-      "trade_no": 469,
-      "exit_time": "2026-11-26 06:00",
-      "cumulative_pnl": -14970.0,
-      "drawdown": -15030.0
-    },
-    {
-      "trade_no": 470,
-      "exit_time": "2026-11-26 06:55",
-      "cumulative_pnl": -15145.0,
-      "drawdown": -15205.0
-    },
-    {
-      "trade_no": 471,
       "exit_time": "2026-11-26 08:15",
-      "cumulative_pnl": -15250.0,
-      "drawdown": -15310.0
-    },
-    {
-      "trade_no": 472,
-      "exit_time": "2026-11-26 10:55",
-      "cumulative_pnl": -14670.0,
-      "drawdown": -14730.0
-    },
-    {
-      "trade_no": 473,
-      "exit_time": "2026-11-26 13:25",
-      "cumulative_pnl": -14665.0,
-      "drawdown": -14725.0
-    },
-    {
-      "trade_no": 474,
-      "exit_time": "2026-11-28 01:25",
-      "cumulative_pnl": -13855.0,
-      "drawdown": -13915.0
-    },
-    {
-      "trade_no": 475,
-      "exit_time": "2026-11-30 19:30",
-      "cumulative_pnl": -15185.0,
-      "drawdown": -15245.0
-    },
-    {
-      "trade_no": 476,
-      "exit_time": "2026-11-30 20:30",
-      "cumulative_pnl": -15240.0,
-      "drawdown": -15300.0
-    },
-    {
-      "trade_no": 477,
-      "exit_time": "2026-11-30 21:40",
-      "cumulative_pnl": -15220.0,
-      "drawdown": -15280.0
-    },
-    {
-      "trade_no": 478,
-      "exit_time": "2026-11-30 22:25",
-      "cumulative_pnl": -15300.0,
-      "drawdown": -15360.0
-    },
-    {
-      "trade_no": 479,
-      "exit_time": "2026-12-01 05:35",
-      "cumulative_pnl": -15475.0,
-      "drawdown": -15535.0
-    },
-    {
-      "trade_no": 480,
-      "exit_time": "2026-12-01 06:00",
-      "cumulative_pnl": -15560.0,
-      "drawdown": -15620.0
-    },
-    {
-      "trade_no": 481,
-      "exit_time": "2026-12-01 08:10",
-      "cumulative_pnl": -15675.0,
-      "drawdown": -15735.0
-    },
-    {
-      "trade_no": 482,
-      "exit_time": "2026-12-01 12:25",
-      "cumulative_pnl": -15215.0,
-      "drawdown": -15275.0
-    },
-    {
-      "trade_no": 483,
-      "exit_time": "2026-12-01 14:15",
-      "cumulative_pnl": -15085.0,
-      "drawdown": -15145.0
-    },
-    {
-      "trade_no": 484,
-      "exit_time": "2026-12-01 16:20",
-      "cumulative_pnl": -15190.0,
-      "drawdown": -15250.0
-    },
-    {
-      "trade_no": 485,
-      "exit_time": "2026-12-02 00:40",
-      "cumulative_pnl": -15935.0,
-      "drawdown": -15995.0
-    },
-    {
-      "trade_no": 486,
-      "exit_time": "2026-12-02 03:35",
-      "cumulative_pnl": -15985.0,
-      "drawdown": -16045.0
-    },
-    {
-      "trade_no": 487,
-      "exit_time": "2026-12-02 03:45",
-      "cumulative_pnl": -16045.0,
-      "drawdown": -16105.0
-    },
-    {
-      "trade_no": 488,
-      "exit_time": "2026-12-02 06:10",
-      "cumulative_pnl": -15990.0,
-      "drawdown": -16050.0
-    },
-    {
-      "trade_no": 489,
-      "exit_time": "2026-12-02 09:05",
-      "cumulative_pnl": -16020.0,
-      "drawdown": -16080.0
-    },
-    {
-      "trade_no": 490,
-      "exit_time": "2026-12-02 11:05",
-      "cumulative_pnl": -15705.0,
-      "drawdown": -15765.0
-    },
-    {
-      "trade_no": 491,
-      "exit_time": "2026-12-02 15:45",
-      "cumulative_pnl": -14965.0,
-      "drawdown": -15025.0
-    },
-    {
-      "trade_no": 492,
-      "exit_time": "2026-12-02 16:30",
-      "cumulative_pnl": -14990.0,
-      "drawdown": -15050.0
-    },
-    {
-      "trade_no": 493,
-      "exit_time": "2026-12-02 16:35",
-      "cumulative_pnl": -14980.0,
-      "drawdown": -15040.0
-    },
-    {
-      "trade_no": 494,
-      "exit_time": "2026-12-02 18:55",
-      "cumulative_pnl": -14805.0,
-      "drawdown": -14865.0
-    },
-    {
-      "trade_no": 495,
-      "exit_time": "2026-12-02 20:40",
-      "cumulative_pnl": -14810.0,
-      "drawdown": -14870.0
-    },
-    {
-      "trade_no": 496,
-      "exit_time": "2026-12-02 22:15",
-      "cumulative_pnl": -14700.0,
-      "drawdown": -14760.0
-    },
-    {
-      "trade_no": 497,
-      "exit_time": "2026-12-02 22:25",
-      "cumulative_pnl": -14775.0,
-      "drawdown": -14835.0
-    },
-    {
-      "trade_no": 498,
-      "exit_time": "2026-12-02 23:20",
-      "cumulative_pnl": -14900.0,
-      "drawdown": -14960.0
-    },
-    {
-      "trade_no": 499,
-      "exit_time": "2026-12-03 01:10",
-      "cumulative_pnl": -14970.0,
-      "drawdown": -15030.0
-    },
-    {
-      "trade_no": 500,
-      "exit_time": "2026-12-03 04:00",
-      "cumulative_pnl": -14780.0,
-      "drawdown": -14840.0
-    },
-    {
-      "trade_no": 501,
-      "exit_time": "2026-12-03 04:10",
-      "cumulative_pnl": -14820.0,
-      "drawdown": -14880.0
-    },
-    {
-      "trade_no": 502,
-      "exit_time": "2026-12-03 04:15",
-      "cumulative_pnl": -14850.0,
-      "drawdown": -14910.0
-    },
-    {
-      "trade_no": 503,
-      "exit_time": "2026-12-03 04:20",
-      "cumulative_pnl": -14845.0,
-      "drawdown": -14905.0
-    },
-    {
-      "trade_no": 504,
-      "exit_time": "2026-12-03 04:30",
-      "cumulative_pnl": -14860.0,
-      "drawdown": -14920.0
-    },
-    {
-      "trade_no": 505,
-      "exit_time": "2026-12-03 05:00",
-      "cumulative_pnl": -14950.0,
-      "drawdown": -15010.0
-    },
-    {
-      "trade_no": 506,
-      "exit_time": "2026-12-03 14:30",
-      "cumulative_pnl": -14600.0,
-      "drawdown": -14660.0
-    },
-    {
-      "trade_no": 507,
-      "exit_time": "2026-12-03 15:40",
-      "cumulative_pnl": -14675.0,
+      "cumulative_pnl": -14760.0,
       "drawdown": -14735.0
     },
     {
-      "trade_no": 508,
-      "exit_time": "2026-12-03 16:10",
-      "cumulative_pnl": -14830.0,
-      "drawdown": -14890.0
+      "trade_no": 450,
+      "exit_time": "2026-11-26 10:55",
+      "cumulative_pnl": -14180.0,
+      "drawdown": -14155.0
     },
     {
-      "trade_no": 509,
-      "exit_time": "2026-12-03 19:30",
+      "trade_no": 451,
+      "exit_time": "2026-11-26 13:25",
+      "cumulative_pnl": -14175.0,
+      "drawdown": -14150.0
+    },
+    {
+      "trade_no": 452,
+      "exit_time": "2026-11-28 01:25",
+      "cumulative_pnl": -13365.0,
+      "drawdown": -13340.0
+    },
+    {
+      "trade_no": 453,
+      "exit_time": "2026-11-30 19:30",
+      "cumulative_pnl": -14695.0,
+      "drawdown": -14670.0
+    },
+    {
+      "trade_no": 454,
+      "exit_time": "2026-11-30 20:30",
+      "cumulative_pnl": -14750.0,
+      "drawdown": -14725.0
+    },
+    {
+      "trade_no": 455,
+      "exit_time": "2026-11-30 21:40",
+      "cumulative_pnl": -14730.0,
+      "drawdown": -14705.0
+    },
+    {
+      "trade_no": 456,
+      "exit_time": "2026-11-30 22:25",
+      "cumulative_pnl": -14810.0,
+      "drawdown": -14785.0
+    },
+    {
+      "trade_no": 457,
+      "exit_time": "2026-12-01 05:35",
+      "cumulative_pnl": -14985.0,
+      "drawdown": -14960.0
+    },
+    {
+      "trade_no": 458,
+      "exit_time": "2026-12-01 06:00",
+      "cumulative_pnl": -15070.0,
+      "drawdown": -15045.0
+    },
+    {
+      "trade_no": 459,
+      "exit_time": "2026-12-01 08:10",
+      "cumulative_pnl": -15185.0,
+      "drawdown": -15160.0
+    },
+    {
+      "trade_no": 460,
+      "exit_time": "2026-12-01 12:25",
+      "cumulative_pnl": -14725.0,
+      "drawdown": -14700.0
+    },
+    {
+      "trade_no": 461,
+      "exit_time": "2026-12-01 14:15",
+      "cumulative_pnl": -14595.0,
+      "drawdown": -14570.0
+    },
+    {
+      "trade_no": 462,
+      "exit_time": "2026-12-01 16:20",
+      "cumulative_pnl": -14700.0,
+      "drawdown": -14675.0
+    },
+    {
+      "trade_no": 463,
+      "exit_time": "2026-12-02 00:40",
+      "cumulative_pnl": -15445.0,
+      "drawdown": -15420.0
+    },
+    {
+      "trade_no": 464,
+      "exit_time": "2026-12-02 03:35",
+      "cumulative_pnl": -15495.0,
+      "drawdown": -15470.0
+    },
+    {
+      "trade_no": 465,
+      "exit_time": "2026-12-02 03:45",
+      "cumulative_pnl": -15555.0,
+      "drawdown": -15530.0
+    },
+    {
+      "trade_no": 466,
+      "exit_time": "2026-12-02 06:10",
+      "cumulative_pnl": -15500.0,
+      "drawdown": -15475.0
+    },
+    {
+      "trade_no": 467,
+      "exit_time": "2026-12-02 09:05",
+      "cumulative_pnl": -15530.0,
+      "drawdown": -15505.0
+    },
+    {
+      "trade_no": 468,
+      "exit_time": "2026-12-02 11:05",
+      "cumulative_pnl": -15215.0,
+      "drawdown": -15190.0
+    },
+    {
+      "trade_no": 469,
+      "exit_time": "2026-12-02 15:45",
+      "cumulative_pnl": -14475.0,
+      "drawdown": -14450.0
+    },
+    {
+      "trade_no": 470,
+      "exit_time": "2026-12-02 16:30",
+      "cumulative_pnl": -14500.0,
+      "drawdown": -14475.0
+    },
+    {
+      "trade_no": 471,
+      "exit_time": "2026-12-02 16:35",
+      "cumulative_pnl": -14490.0,
+      "drawdown": -14465.0
+    },
+    {
+      "trade_no": 472,
+      "exit_time": "2026-12-02 18:55",
+      "cumulative_pnl": -14315.0,
+      "drawdown": -14290.0
+    },
+    {
+      "trade_no": 473,
+      "exit_time": "2026-12-02 20:40",
+      "cumulative_pnl": -14320.0,
+      "drawdown": -14295.0
+    },
+    {
+      "trade_no": 474,
+      "exit_time": "2026-12-02 22:15",
+      "cumulative_pnl": -14210.0,
+      "drawdown": -14185.0
+    },
+    {
+      "trade_no": 475,
+      "exit_time": "2026-12-02 22:25",
       "cumulative_pnl": -14285.0,
+      "drawdown": -14260.0
+    },
+    {
+      "trade_no": 476,
+      "exit_time": "2026-12-02 23:20",
+      "cumulative_pnl": -14410.0,
+      "drawdown": -14385.0
+    },
+    {
+      "trade_no": 477,
+      "exit_time": "2026-12-03 01:10",
+      "cumulative_pnl": -14480.0,
+      "drawdown": -14455.0
+    },
+    {
+      "trade_no": 478,
+      "exit_time": "2026-12-03 04:00",
+      "cumulative_pnl": -14290.0,
+      "drawdown": -14265.0
+    },
+    {
+      "trade_no": 479,
+      "exit_time": "2026-12-03 04:10",
+      "cumulative_pnl": -14330.0,
+      "drawdown": -14305.0
+    },
+    {
+      "trade_no": 480,
+      "exit_time": "2026-12-03 04:15",
+      "cumulative_pnl": -14360.0,
+      "drawdown": -14335.0
+    },
+    {
+      "trade_no": 481,
+      "exit_time": "2026-12-03 04:20",
+      "cumulative_pnl": -14355.0,
+      "drawdown": -14330.0
+    },
+    {
+      "trade_no": 482,
+      "exit_time": "2026-12-03 04:30",
+      "cumulative_pnl": -14370.0,
       "drawdown": -14345.0
     },
     {
-      "trade_no": 510,
+      "trade_no": 483,
+      "exit_time": "2026-12-03 05:00",
+      "cumulative_pnl": -14460.0,
+      "drawdown": -14435.0
+    },
+    {
+      "trade_no": 484,
+      "exit_time": "2026-12-03 14:30",
+      "cumulative_pnl": -14110.0,
+      "drawdown": -14085.0
+    },
+    {
+      "trade_no": 485,
+      "exit_time": "2026-12-03 15:40",
+      "cumulative_pnl": -14185.0,
+      "drawdown": -14160.0
+    },
+    {
+      "trade_no": 486,
+      "exit_time": "2026-12-03 16:10",
+      "cumulative_pnl": -14340.0,
+      "drawdown": -14315.0
+    },
+    {
+      "trade_no": 487,
+      "exit_time": "2026-12-03 19:30",
+      "cumulative_pnl": -13795.0,
+      "drawdown": -13770.0
+    },
+    {
+      "trade_no": 488,
       "exit_time": "2026-12-04 01:55",
-      "cumulative_pnl": -13480.0,
-      "drawdown": -13540.0
+      "cumulative_pnl": -12990.0,
+      "drawdown": -12965.0
     },
     {
-      "trade_no": 511,
+      "trade_no": 489,
       "exit_time": "2026-12-04 09:05",
-      "cumulative_pnl": -13400.0,
-      "drawdown": -13460.0
+      "cumulative_pnl": -12910.0,
+      "drawdown": -12885.0
     },
     {
-      "trade_no": 512,
+      "trade_no": 490,
       "exit_time": "2026-12-04 09:10",
-      "cumulative_pnl": -13480.0,
-      "drawdown": -13540.0
+      "cumulative_pnl": -12990.0,
+      "drawdown": -12965.0
     },
     {
-      "trade_no": 513,
+      "trade_no": 491,
       "exit_time": "2026-12-04 15:50",
-      "cumulative_pnl": -12005.0,
-      "drawdown": -12065.0
+      "cumulative_pnl": -11515.0,
+      "drawdown": -11490.0
     },
     {
-      "trade_no": 514,
+      "trade_no": 492,
       "exit_time": "2026-12-04 18:55",
-      "cumulative_pnl": -11985.0,
+      "cumulative_pnl": -11495.0,
+      "drawdown": -11470.0
+    },
+    {
+      "trade_no": 493,
+      "exit_time": "2026-12-04 22:30",
+      "cumulative_pnl": -12020.0,
+      "drawdown": -11995.0
+    },
+    {
+      "trade_no": 494,
+      "exit_time": "2026-12-04 23:15",
+      "cumulative_pnl": -12210.0,
+      "drawdown": -12185.0
+    },
+    {
+      "trade_no": 495,
+      "exit_time": "2026-12-04 23:20",
+      "cumulative_pnl": -12115.0,
+      "drawdown": -12090.0
+    },
+    {
+      "trade_no": 496,
+      "exit_time": "2026-12-04 23:35",
+      "cumulative_pnl": -12150.0,
+      "drawdown": -12125.0
+    },
+    {
+      "trade_no": 497,
+      "exit_time": "2026-12-05 01:25",
+      "cumulative_pnl": -12070.0,
       "drawdown": -12045.0
     },
     {
-      "trade_no": 515,
-      "exit_time": "2026-12-04 22:30",
-      "cumulative_pnl": -12510.0,
-      "drawdown": -12570.0
-    },
-    {
-      "trade_no": 516,
-      "exit_time": "2026-12-04 23:15",
-      "cumulative_pnl": -12700.0,
-      "drawdown": -12760.0
-    },
-    {
-      "trade_no": 517,
-      "exit_time": "2026-12-04 23:20",
-      "cumulative_pnl": -12605.0,
-      "drawdown": -12665.0
-    },
-    {
-      "trade_no": 518,
-      "exit_time": "2026-12-04 23:35",
-      "cumulative_pnl": -12640.0,
-      "drawdown": -12700.0
-    },
-    {
-      "trade_no": 519,
-      "exit_time": "2026-12-05 01:25",
-      "cumulative_pnl": -12560.0,
-      "drawdown": -12620.0
-    },
-    {
-      "trade_no": 520,
+      "trade_no": 498,
       "exit_time": "2026-12-05 02:45",
-      "cumulative_pnl": -12640.0,
-      "drawdown": -12700.0
+      "cumulative_pnl": -12150.0,
+      "drawdown": -12125.0
     },
     {
-      "trade_no": 521,
+      "trade_no": 499,
       "exit_time": "2026-12-05 04:15",
-      "cumulative_pnl": -12700.0,
-      "drawdown": -12760.0
+      "cumulative_pnl": -12210.0,
+      "drawdown": -12185.0
     },
     {
-      "trade_no": 522,
+      "trade_no": 500,
       "exit_time": "2026-12-07 09:35",
-      "cumulative_pnl": -12935.0,
-      "drawdown": -12995.0
+      "cumulative_pnl": -12445.0,
+      "drawdown": -12420.0
     },
     {
-      "trade_no": 523,
+      "trade_no": 501,
       "exit_time": "2026-12-07 11:15",
-      "cumulative_pnl": -12815.0,
-      "drawdown": -12875.0
+      "cumulative_pnl": -12325.0,
+      "drawdown": -12300.0
     },
     {
-      "trade_no": 524,
+      "trade_no": 502,
       "exit_time": "2026-12-07 12:40",
-      "cumulative_pnl": -12940.0,
-      "drawdown": -13000.0
+      "cumulative_pnl": -12450.0,
+      "drawdown": -12425.0
     },
     {
-      "trade_no": 525,
+      "trade_no": 503,
       "exit_time": "2026-12-07 16:05",
-      "cumulative_pnl": -12835.0,
-      "drawdown": -12895.0
+      "cumulative_pnl": -12345.0,
+      "drawdown": -12320.0
     },
     {
-      "trade_no": 526,
+      "trade_no": 504,
       "exit_time": "2026-12-07 17:20",
-      "cumulative_pnl": -12920.0,
-      "drawdown": -12980.0
+      "cumulative_pnl": -12430.0,
+      "drawdown": -12405.0
     },
     {
-      "trade_no": 527,
+      "trade_no": 505,
       "exit_time": "2026-12-07 23:20",
-      "cumulative_pnl": -12685.0,
-      "drawdown": -12745.0
+      "cumulative_pnl": -12195.0,
+      "drawdown": -12170.0
     },
     {
-      "trade_no": 528,
+      "trade_no": 506,
       "exit_time": "2026-12-07 23:25",
-      "cumulative_pnl": -12830.0,
-      "drawdown": -12890.0
+      "cumulative_pnl": -12340.0,
+      "drawdown": -12315.0
     },
     {
-      "trade_no": 529,
+      "trade_no": 507,
       "exit_time": "2026-12-08 00:25",
-      "cumulative_pnl": -12865.0,
-      "drawdown": -12925.0
+      "cumulative_pnl": -12375.0,
+      "drawdown": -12350.0
     },
     {
-      "trade_no": 530,
+      "trade_no": 508,
       "exit_time": "2026-12-08 01:00",
-      "cumulative_pnl": -13010.0,
+      "cumulative_pnl": -12520.0,
+      "drawdown": -12495.0
+    },
+    {
+      "trade_no": 509,
+      "exit_time": "2026-12-08 03:20",
+      "cumulative_pnl": -12505.0,
+      "drawdown": -12480.0
+    },
+    {
+      "trade_no": 510,
+      "exit_time": "2026-12-08 04:30",
+      "cumulative_pnl": -12650.0,
+      "drawdown": -12625.0
+    },
+    {
+      "trade_no": 511,
+      "exit_time": "2026-12-08 05:55",
+      "cumulative_pnl": -12715.0,
+      "drawdown": -12690.0
+    },
+    {
+      "trade_no": 512,
+      "exit_time": "2026-12-08 06:50",
+      "cumulative_pnl": -12795.0,
+      "drawdown": -12770.0
+    },
+    {
+      "trade_no": 513,
+      "exit_time": "2026-12-08 08:20",
+      "cumulative_pnl": -12895.0,
+      "drawdown": -12870.0
+    },
+    {
+      "trade_no": 514,
+      "exit_time": "2026-12-08 08:45",
+      "cumulative_pnl": -13095.0,
       "drawdown": -13070.0
     },
     {
+      "trade_no": 515,
+      "exit_time": "2026-12-08 09:40",
+      "cumulative_pnl": -13195.0,
+      "drawdown": -13170.0
+    },
+    {
+      "trade_no": 516,
+      "exit_time": "2026-12-08 09:55",
+      "cumulative_pnl": -13295.0,
+      "drawdown": -13270.0
+    },
+    {
+      "trade_no": 517,
+      "exit_time": "2026-12-08 10:30",
+      "cumulative_pnl": -13335.0,
+      "drawdown": -13310.0
+    },
+    {
+      "trade_no": 518,
+      "exit_time": "2026-12-08 14:35",
+      "cumulative_pnl": -12390.0,
+      "drawdown": -12365.0
+    },
+    {
+      "trade_no": 519,
+      "exit_time": "2026-12-08 16:00",
+      "cumulative_pnl": -12455.0,
+      "drawdown": -12430.0
+    },
+    {
+      "trade_no": 520,
+      "exit_time": "2026-12-08 16:05",
+      "cumulative_pnl": -12495.0,
+      "drawdown": -12470.0
+    },
+    {
+      "trade_no": 521,
+      "exit_time": "2026-12-08 18:15",
+      "cumulative_pnl": -12410.0,
+      "drawdown": -12385.0
+    },
+    {
+      "trade_no": 522,
+      "exit_time": "2026-12-08 19:00",
+      "cumulative_pnl": -12600.0,
+      "drawdown": -12575.0
+    },
+    {
+      "trade_no": 523,
+      "exit_time": "2026-12-08 20:25",
+      "cumulative_pnl": -12715.0,
+      "drawdown": -12690.0
+    },
+    {
+      "trade_no": 524,
+      "exit_time": "2026-12-08 22:20",
+      "cumulative_pnl": -12685.0,
+      "drawdown": -12660.0
+    },
+    {
+      "trade_no": 525,
+      "exit_time": "2026-12-09 02:10",
+      "cumulative_pnl": -12220.0,
+      "drawdown": -12195.0
+    },
+    {
+      "trade_no": 526,
+      "exit_time": "2026-12-09 06:10",
+      "cumulative_pnl": -11980.0,
+      "drawdown": -11955.0
+    },
+    {
+      "trade_no": 527,
+      "exit_time": "2026-12-09 09:30",
+      "cumulative_pnl": -11935.0,
+      "drawdown": -11910.0
+    },
+    {
+      "trade_no": 528,
+      "exit_time": "2026-12-09 11:30",
+      "cumulative_pnl": -12025.0,
+      "drawdown": -12000.0
+    },
+    {
+      "trade_no": 529,
+      "exit_time": "2026-12-09 13:50",
+      "cumulative_pnl": -11985.0,
+      "drawdown": -11960.0
+    },
+    {
+      "trade_no": 530,
+      "exit_time": "2026-12-09 14:20",
+      "cumulative_pnl": -12070.0,
+      "drawdown": -12045.0
+    },
+    {
       "trade_no": 531,
-      "exit_time": "2026-12-08 03:20",
-      "cumulative_pnl": -12995.0,
-      "drawdown": -13055.0
+      "exit_time": "2026-12-09 15:20",
+      "cumulative_pnl": -12115.0,
+      "drawdown": -12090.0
     },
     {
       "trade_no": 532,
-      "exit_time": "2026-12-08 04:30",
-      "cumulative_pnl": -13140.0,
-      "drawdown": -13200.0
+      "exit_time": "2026-12-09 15:25",
+      "cumulative_pnl": -12135.0,
+      "drawdown": -12110.0
     },
     {
       "trade_no": 533,
-      "exit_time": "2026-12-08 05:55",
-      "cumulative_pnl": -13205.0,
-      "drawdown": -13265.0
+      "exit_time": "2026-12-09 15:30",
+      "cumulative_pnl": -12195.0,
+      "drawdown": -12170.0
     },
     {
       "trade_no": 534,
-      "exit_time": "2026-12-08 06:50",
-      "cumulative_pnl": -13285.0,
-      "drawdown": -13345.0
+      "exit_time": "2026-12-09 17:20",
+      "cumulative_pnl": -12205.0,
+      "drawdown": -12180.0
     },
     {
       "trade_no": 535,
-      "exit_time": "2026-12-08 08:20",
-      "cumulative_pnl": -13385.0,
-      "drawdown": -13445.0
+      "exit_time": "2026-12-09 17:45",
+      "cumulative_pnl": -12390.0,
+      "drawdown": -12365.0
     },
     {
       "trade_no": 536,
-      "exit_time": "2026-12-08 08:45",
-      "cumulative_pnl": -13585.0,
-      "drawdown": -13645.0
+      "exit_time": "2026-12-09 18:20",
+      "cumulative_pnl": -12550.0,
+      "drawdown": -12525.0
     },
     {
       "trade_no": 537,
-      "exit_time": "2026-12-08 09:40",
-      "cumulative_pnl": -13685.0,
-      "drawdown": -13745.0
+      "exit_time": "2026-12-09 20:10",
+      "cumulative_pnl": -12535.0,
+      "drawdown": -12510.0
     },
     {
       "trade_no": 538,
-      "exit_time": "2026-12-08 09:55",
-      "cumulative_pnl": -13785.0,
-      "drawdown": -13845.0
+      "exit_time": "2026-12-09 20:55",
+      "cumulative_pnl": -12590.0,
+      "drawdown": -12565.0
     },
     {
       "trade_no": 539,
-      "exit_time": "2026-12-08 10:30",
-      "cumulative_pnl": -13825.0,
-      "drawdown": -13885.0
-    },
-    {
-      "trade_no": 540,
-      "exit_time": "2026-12-08 14:35",
-      "cumulative_pnl": -12880.0,
-      "drawdown": -12940.0
-    },
-    {
-      "trade_no": 541,
-      "exit_time": "2026-12-08 16:00",
-      "cumulative_pnl": -12945.0,
-      "drawdown": -13005.0
-    },
-    {
-      "trade_no": 542,
-      "exit_time": "2026-12-08 16:05",
-      "cumulative_pnl": -12985.0,
-      "drawdown": -13045.0
-    },
-    {
-      "trade_no": 543,
-      "exit_time": "2026-12-08 18:15",
-      "cumulative_pnl": -12900.0,
-      "drawdown": -12960.0
-    },
-    {
-      "trade_no": 544,
-      "exit_time": "2026-12-08 19:00",
-      "cumulative_pnl": -13090.0,
-      "drawdown": -13150.0
-    },
-    {
-      "trade_no": 545,
-      "exit_time": "2026-12-08 20:15",
-      "cumulative_pnl": -13145.0,
-      "drawdown": -13205.0
+      "exit_time": "2026-12-09 20:55",
+      "cumulative_pnl": -12590.0,
+      "drawdown": -12565.0
     }
   ]
 }

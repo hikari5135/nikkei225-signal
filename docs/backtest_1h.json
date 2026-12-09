@@ -1,48 +1,24 @@
 {
-  "updated_at": "2026-12-08T11:28:42.437638+00:00",
+  "updated_at": "2026-12-09T12:09:29.875704+00:00",
   "data_source": "NIY=F",
-  "period_start": "2024-07-19 14:00",
-  "period_end": "2026-12-08 20:00",
+  "period_start": "2024-07-22 14:00",
+  "period_end": "2026-12-09 20:00",
   "unit_note": "1時間足を使った長期検証です(約2年分)。実際のライブシステムは5分足でシグナル判定しているため、この結果は5分足の精度をそのまま代表するものではなく、同じロジックを長期間・粗い足で見た場合の参考値です。損益は日経225指数ポイント換算(円換算・手数料/スプレッド控除前の理論値)。",
   "summary": {
-    "total_trades": 531,
+    "total_trades": 534,
     "win_trades": 186,
-    "lose_trades": 345,
-    "win_rate": 35.0,
-    "total_pnl": 1495.0,
+    "lose_trades": 348,
+    "win_rate": 34.8,
+    "total_pnl": 730.0,
     "avg_win": 743.95,
-    "avg_loss": -396.75,
+    "avg_loss": -395.53,
     "max_win": 5175.0,
     "max_loss": -3775.0,
     "max_drawdown": -11345.0,
-    "expectancy": 2.82,
+    "expectancy": 1.37,
     "profit_factor": 1.01
   },
   "trades": [
-    {
-      "side": "short",
-      "entry_price": 64770.0,
-      "entry_time": "2026-09-19 01:00",
-      "exit_price": 65060.0,
-      "exit_time": "2026-09-21 08:00",
-      "pnl": -290.0
-    },
-    {
-      "side": "long",
-      "entry_price": 65060.0,
-      "entry_time": "2026-09-21 08:00",
-      "exit_price": 65080.0,
-      "exit_time": "2026-09-21 12:00",
-      "pnl": 20.0
-    },
-    {
-      "side": "short",
-      "entry_price": 65080.0,
-      "entry_time": "2026-09-21 12:00",
-      "exit_price": 65220.0,
-      "exit_time": "2026-09-21 14:00",
-      "pnl": -140.0
-    },
     {
       "side": "long",
       "entry_price": 65220.0,
@@ -415,31 +391,37 @@
       "side": "long",
       "entry_price": 61835.0,
       "entry_time": "2026-12-04 01:00",
-      "exit_price": 59680.0,
-      "exit_time": "2026-12-08 20:00",
-      "pnl": -2155.0,
+      "exit_price": 59515.0,
+      "exit_time": "2026-12-09 02:00",
+      "pnl": -2320.0
+    },
+    {
+      "side": "short",
+      "entry_price": 59515.0,
+      "entry_time": "2026-12-09 02:00",
+      "exit_price": 59620.0,
+      "exit_time": "2026-12-09 05:00",
+      "pnl": -105.0
+    },
+    {
+      "side": "long",
+      "entry_price": 59620.0,
+      "entry_time": "2026-12-09 05:00",
+      "exit_price": 59220.0,
+      "exit_time": "2026-12-09 08:00",
+      "pnl": -400.0
+    },
+    {
+      "side": "short",
+      "entry_price": 59220.0,
+      "entry_time": "2026-12-09 08:00",
+      "exit_price": 59315.0,
+      "exit_time": "2026-12-09 20:00",
+      "pnl": -95.0,
       "forced_exit": true
     }
   ],
   "equity_curve": [
-    {
-      "trade_no": 332,
-      "exit_time": "2026-01-07 11:00",
-      "cumulative_pnl": 1885.0,
-      "drawdown": -8480.0
-    },
-    {
-      "trade_no": 333,
-      "exit_time": "2026-01-14 23:00",
-      "cumulative_pnl": 3680.0,
-      "drawdown": -6685.0
-    },
-    {
-      "trade_no": 334,
-      "exit_time": "2026-01-21 02:00",
-      "cumulative_pnl": 5360.0,
-      "drawdown": -5005.0
-    },
     {
       "trade_no": 335,
       "exit_time": "2026-01-23 11:00",
@@ -1618,9 +1600,27 @@
     },
     {
       "trade_no": 531,
-      "exit_time": "2026-12-08 20:00",
-      "cumulative_pnl": 1495.0,
-      "drawdown": -10300.0
+      "exit_time": "2026-12-09 02:00",
+      "cumulative_pnl": 1330.0,
+      "drawdown": -10465.0
+    },
+    {
+      "trade_no": 532,
+      "exit_time": "2026-12-09 05:00",
+      "cumulative_pnl": 1225.0,
+      "drawdown": -10570.0
+    },
+    {
+      "trade_no": 533,
+      "exit_time": "2026-12-09 08:00",
+      "cumulative_pnl": 825.0,
+      "drawdown": -10970.0
+    },
+    {
+      "trade_no": 534,
+      "exit_time": "2026-12-09 20:00",
+      "cumulative_pnl": 730.0,
+      "drawdown": -11065.0
     }
   ]
 }
