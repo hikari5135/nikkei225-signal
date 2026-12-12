@@ -1,33 +1,25 @@
 {
-  "updated_at": "2026-12-11T15:56:43.702513+00:00",
+  "updated_at": "2026-12-12T15:11:54.458608+00:00",
   "data_source": "NIY=F",
   "period_start": "2026-10-02 15:05",
-  "period_end": "2026-12-12 00:45",
+  "period_end": "2026-12-12 06:55",
   "total_days": 62,
   "unit_note": "損益は日経225指数ポイント換算です(円換算・手数料/スプレッド控除前の理論値)。1日1回・その日最初のシグナルのみ採用し、当日中に強制決済するルールです。",
   "summary": {
-    "total_trades": 59,
-    "win_trades": 27,
+    "total_trades": 60,
+    "win_trades": 28,
     "lose_trades": 32,
-    "win_rate": 45.8,
-    "total_pnl": -7160.0,
-    "avg_win": 699.81,
+    "win_rate": 46.7,
+    "total_pnl": -7060.0,
+    "avg_win": 678.39,
     "avg_loss": -814.22,
     "max_win": 2095.0,
     "max_loss": -3655.0,
     "max_drawdown": -11690.0,
-    "expectancy": -121.36,
+    "expectancy": -117.67,
     "profit_factor": 0.73
   },
   "trades": [
-    {
-      "side": "long",
-      "entry_price": 68600.0,
-      "entry_time": "2026-10-13 00:45",
-      "exit_price": 67920.0,
-      "exit_time": "2026-10-13 23:55",
-      "pnl": -680.0
-    },
     {
       "side": "short",
       "entry_price": 67970.0,
@@ -419,6 +411,14 @@
       "exit_price": 57950.0,
       "exit_time": "2026-12-11 23:55",
       "pnl": 1745.0
+    },
+    {
+      "side": "short",
+      "entry_price": 58670.0,
+      "entry_time": "2026-12-12 04:15",
+      "exit_price": 58570.0,
+      "exit_time": "2026-12-12 06:55",
+      "pnl": 100.0
     }
   ],
   "equity_curve": [
@@ -775,6 +775,12 @@
       "exit_time": "2026-12-11 23:55",
       "cumulative_pnl": -7160.0,
       "drawdown": -6590.0
+    },
+    {
+      "trade_no": 60,
+      "exit_time": "2026-12-12 06:55",
+      "cumulative_pnl": -7060.0,
+      "drawdown": -6490.0
     }
   ]
 }
