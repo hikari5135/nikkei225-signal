@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-22T07:10:22.102935+00:00",
+  "updated_at": "2026-12-23T06:45:13.751463+00:00",
   "data_source": "NIY=F",
-  "period_start": "2024-08-02 14:00",
-  "period_end": "2026-12-22 16:00",
+  "period_start": "2024-08-05 14:00",
+  "period_end": "2026-12-23 15:00",
   "unit_note": "1時間足を使った長期検証です(約2年分)。実際のライブシステムは5分足でシグナル判定しているため、この結果は5分足の精度をそのまま代表するものではなく、同じロジックを長期間・粗い足で見た場合の参考値です。損益は日経225指数ポイント換算(円換算・手数料/スプレッド控除前の理論値)。",
   "summary": {
     "total_trades": 534,
     "win_trades": 188,
     "lose_trades": 346,
     "win_rate": 35.2,
-    "total_pnl": -2715.0,
-    "avg_win": 719.84,
+    "total_pnl": -2035.0,
+    "avg_win": 723.46,
     "avg_loss": -398.97,
     "max_win": 5055.0,
     "max_loss": -3775.0,
     "max_drawdown": -11785.0,
-    "expectancy": -5.08,
-    "profit_factor": 0.98
+    "expectancy": -3.81,
+    "profit_factor": 0.99
   },
   "trades": [
     {
@@ -415,9 +415,9 @@
       "side": "short",
       "entry_price": 61365.0,
       "entry_time": "2026-12-22 12:00",
-      "exit_price": 60980.0,
-      "exit_time": "2026-12-22 16:00",
-      "pnl": 385.0,
+      "exit_price": 60300.0,
+      "exit_time": "2026-12-23 15:00",
+      "pnl": 1065.0,
       "forced_exit": true
     }
   ],
@@ -1618,9 +1618,9 @@
     },
     {
       "trade_no": 534,
-      "exit_time": "2026-12-22 16:00",
-      "cumulative_pnl": -2715.0,
-      "drawdown": -8810.0
+      "exit_time": "2026-12-23 15:00",
+      "cumulative_pnl": -2035.0,
+      "drawdown": -8130.0
     }
   ]
 }
