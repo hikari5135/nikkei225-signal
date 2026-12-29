@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-28T07:35:32.109758+00:00",
-  "total_history_points": 3452,
+  "generated_at": "2026-12-29T07:48:24.486094+00:00",
+  "total_history_points": 3455,
   "total_signals": 156,
   "overall": {
     "30min": {
       "買い": {
-        "n": 79,
+        "n": 80,
         "win": 43,
-        "lose": 35,
+        "lose": 36,
         "flat": 1,
-        "win_rate": 54.4,
-        "avg_change_points": 27.8,
+        "win_rate": 53.8,
+        "avg_change_points": 23.64,
         "sufficient_data": true
       },
       "売り": {
@@ -25,12 +25,12 @@
     },
     "60min": {
       "買い": {
-        "n": 79,
+        "n": 80,
         "win": 43,
-        "lose": 35,
+        "lose": 36,
         "flat": 1,
-        "win_rate": 54.4,
-        "avg_change_points": 2.1,
+        "win_rate": 53.8,
+        "avg_change_points": -1.74,
         "sufficient_data": true
       },
       "売り": {
@@ -45,12 +45,12 @@
     },
     "120min": {
       "買い": {
-        "n": 79,
+        "n": 80,
         "win": 40,
-        "lose": 38,
+        "lose": 39,
         "flat": 1,
-        "win_rate": 50.6,
-        "avg_change_points": 31.09,
+        "win_rate": 50.0,
+        "avg_change_points": 26.89,
         "sufficient_data": true
       },
       "売り": {
@@ -163,10 +163,10 @@
     },
     {
       "label": "12時",
-      "n": 7,
+      "n": 8,
       "win": 3,
-      "lose": 4,
-      "win_rate": 42.9,
+      "lose": 5,
+      "win_rate": 37.5,
       "sufficient_data": true
     },
     {
@@ -261,10 +261,10 @@
   "by_weekday": [
     {
       "label": "月",
-      "n": 20,
+      "n": 21,
       "win": 14,
-      "lose": 6,
-      "win_rate": 70.0,
+      "lose": 7,
+      "win_rate": 66.7,
       "sufficient_data": true
     },
     {
