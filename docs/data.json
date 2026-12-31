@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:43:14.527277+00:00",
+  "updated_at": "2026-12-31T20:14:32.019174+00:00",
   "latest_time": "2026-12-30 15:25",
   "latest_close": 61009.98,
   "signal": "様子見",
@@ -1555,8 +1555,8 @@
       "signal": "様子見",
       "score": 0,
       "score_normalized": 0,
-      "close": 60430.0,
-      "time": "2026-12-31 21:00",
+      "close": 60005.0,
+      "time": "2027-01-01 04:00",
       "data_source": "NIY=F"
     },
     "1h": {
@@ -1564,8 +1564,8 @@
       "signal": "様子見",
       "score": 0,
       "score_normalized": 0,
-      "close": 60430.0,
-      "time": "2026-12-31 21:00",
+      "close": 60005.0,
+      "time": "2027-01-01 04:00",
       "data_source": "NIY=F"
     }
   },
